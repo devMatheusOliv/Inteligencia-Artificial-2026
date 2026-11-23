@@ -53,11 +53,11 @@ espécies reais, seguido de avaliação com ARI e matriz de confusão.
 as 15 questões interpretadas a partir dos experimentos e as acurácias do
 modelo convencional e do modelo automático (`extra_tree`).
 
-- EdgeImpulse_MatheusEJoao_6ºB_Noturno.zip: entrega da atividade prática de
+- EdgeImpulse_MatheusEJoao_6ºB_Noturno.pdf: relatório da atividade prática de
 reconhecimento de movimentos com acelerômetro de smartphone no Edge Impulse.
-Contém o relatório em PDF, com procedimentos, matrizes de confusão, testes de
-classificação, detecção de anomalias e capturas de tela, além do arquivo com o
-link do projeto compartilhado.
+Contém procedimentos, matrizes de confusão, testes de classificação, detecção
+de anomalias e capturas de tela. O link do projeto compartilhado está no próprio
+relatório.
 
 ## Observações
 
