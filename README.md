@@ -6,6 +6,10 @@ Artificial, do curso de Engenharia de Software.
 Matheus Luiz
 6B - Noturno
 
+## Como avaliar
+
+Comece por [SVM](exercicios_svm.ipynb) e compare o objetivo de classificação com o de agrupamento no [exercício de K-Means](KMeans_Iris_MatheusLuiz_6ºB_Noturno.ipynb).
+
 ## Conteúdo
 
 - Exercícios_Python_MatheusLuiz_6ºB_Noturno.ipynb: lista de 50 exercícios de
